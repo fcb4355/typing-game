@@ -1,0 +1,5 @@
+Typing Speed Test 
+   Techs used :
+      ---- ReactJs - Vite.
+      ---- Tailwind Css.
+      ---- Hero Ui.
